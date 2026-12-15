@@ -16,7 +16,7 @@ body {
 /* Header */
 header {
     background-color: #075e54;
-    color: white;
+    color: blue;
     padding: 20px;
     text-align: center;
 }
@@ -33,7 +33,7 @@ nav {
 }
 
 nav a {
-    color: white;
+    color: blue;
     text-decoration: none;
     margin: 15px;
     font-weight: bold;
