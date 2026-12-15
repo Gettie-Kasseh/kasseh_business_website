@@ -1,24 +1,59 @@
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Gettie Cafe</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kasseh Business Website</title>
+
+    <!-- Connect CSS -->
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <h1>Welcome to Gettie Cafe</h1>
+    <header>
+        <h1>Welcome to Kasseh Business</h1>
+        <p>Your satisfaction is our priority</p>
+    </header>
 
-    <p>Welcome to our business website!</p>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </nav>
 
-    <h2>About Us</h2>
-    <p>We offer quality services to our customers.</p>
+    <section class="container" id="home">
+        <h2>Welcome to Our Business</h2>
+        <p>We provide quality services to our customers.</p>
+        <button onclick="welcomeMessage()">Get Started</button>
+    </section>
 
-    <h2>Our Services</h2>
-    <p>We are here to serve you.</p>
+    <section class="container" id="about">
+        <h2>About Us</h2>
+        <p>Kasseh Business is committed to providing reliable and quality services.</p>
+    </section>
 
-    <h2>Contact Us</h2>
-    <p>Call/WhatsApp: 0759352827</p>
-    <p>Find us in Bungoma Town.</p>
+    <section class="container" id="services">
+        <h2>Our Services</h2>
+        <p>We offer professional services to meet your needs.</p>
+    </section>
+
+    <section class="container" id="contact">
+        <h2>Contact Us</h2>
+        <p>Get in touch with us today.</p>
+        <button onclick="contactUs()">Contact Us</button>
+    </section>
+
+    <footer>
+        <p>&copy; <span id="year"></span> Kasseh Business. All rights reserved.</p>
+    </footer>
+
+    <!-- Connect JavaScript -->
+    <script src="script.js"></script>
 
 </body>
 </html>
+
+
